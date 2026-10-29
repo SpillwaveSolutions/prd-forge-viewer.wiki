@@ -1,4 +1,5 @@
-> **Current** — plan not yet started; plans are frozen once written, a changed design gets a new plan.
+> **Current** — plan in flight; plans are frozen once written, a changed design gets a new plan.
+
 
 # Release 1 completion plan: build the 15 remaining requirements
 
