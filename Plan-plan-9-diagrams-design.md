@@ -1,4 +1,4 @@
-> **Current** — plan not yet started; plans are frozen once written, a changed design gets a new plan.
+> **Current** — completed plan; plans are frozen once written, a changed design gets a new plan.
 
 # Plan 9: diagrams as images, optional grades, and a better layout
 
